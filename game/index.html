@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grand Prix Puncak Neon — Balapan Malam di Sirkuit Pegunungan</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #04040f;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, sans-serif;
+  }
+  canvas {
+    width: min(100vw, calc(100vh * 16 / 9));
+    height: min(100vh, calc(100vw * 9 / 16));
+    display: block;
+    background: #04040f;
+  }
+</style>
+</head>
+<body>
+<canvas id="game"></canvas>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
